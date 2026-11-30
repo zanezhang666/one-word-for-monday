@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Munday — One Word for Monday</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: #f6f1e7; color: #1c1a16; }
+  .page { width: 1180px; margin: 0 auto; padding: 56px 64px 64px; }
+  .kicker { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; letter-spacing: .35em; text-transform: uppercase; color: #8a6d2f; }
+  h1 { font-size: 150px; line-height: 1.02; font-weight: 700; letter-spacing: -2px; margin: 18px 0 8px; }
+  h1 em { font-style: normal; color: #b3541e; }
+  .sub { font-size: 26px; line-height: 1.45; color: #4a4438; max-width: 980px; }
+  .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; margin: 48px 0 40px; }
+  .day { border: 2px solid #d8cfba; border-radius: 14px; padding: 18px 14px 20px; background: #fffdf7; min-height: 150px; }
+  .day .num { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; color: #8a8172; }
+  .day .name { font-size: 26px; font-weight: 700; margin-top: 8px; }
+  .day .note { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.5; color: #6d6455; margin-top: 10px; }
+  .day.hot { border-color: #b3541e; background: #b3541e; color: #fff; }
+  .day.hot .num { color: #ffd9bd; }
+  .day.hot .note { color: #ffe9d6; }
+  .sentences { border-top: 2px solid #d8cfba; padding-top: 28px; }
+  .sentences p { font-size: 30px; line-height: 1.6; }
+  .sentences p + p { margin-top: 14px; }
+  .sentences b { color: #b3541e; }
+  .foot { margin-top: 40px; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; color: #8a8172; line-height: 1.7; }
+  /* scene 2: the word, huge, alone */
+  .hero { min-height: 800px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .hero .word { font-size: 260px; line-height: 1; font-weight: 700; letter-spacing: -6px; }
+  .hero .word em { font-style: normal; color: #b3541e; }
+  .hero .tag { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 22px; letter-spacing: .3em; text-transform: uppercase; color: #8a6d2f; margin-top: 28px; }
+  .hero .say { font-size: 28px; font-style: italic; color: #4a4438; margin-top: 18px; }
+  /* scene 3: calendar card */
+  .card { width: 640px; margin: 0 auto; background: #fffdf7; border: 2px solid #d8cfba; border-radius: 20px; overflow: hidden; }
+  .card .top { background: #b3541e; color: #fff; padding: 26px 32px; }
+  .card .top .m { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 18px; letter-spacing: .3em; text-transform: uppercase; }
+  .card .top .d { font-size: 88px; font-weight: 700; line-height: 1.05; }
+  .card .body { padding: 28px 32px 32px; }
+  .card .body p { font-size: 24px; line-height: 1.55; }
+  .card .body p + p { margin-top: 12px; }
+  .card .body b { color: #b3541e; }
+  .section-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 14px; letter-spacing: .35em; text-transform: uppercase; color: #8a6d2f; text-align: center; margin: 70px 0 30px; }
+</style>
+</head>
+<body>
+<div class="page" id="scene-week">
+  <div class="kicker">One word for Monday &middot; a new name for the first day</div>
+  <h1>Meet <em>Munday</em>.</h1>
+  <p class="sub">The Middle English spelling of Monday itself — the form the day was
+  written under for centuries before the spelling settled. Not a description,
+  not a mood, not a joke. Just the day, renamed.</p>
+  <div class="week">
+    <div class="day hot"><div class="num">01</div><div class="name">Munday</div><div class="note">The first day. Brisk, not gloomy.</div></div>
+    <div class="day"><div class="num">02</div><div class="name">Tuesday</div><div class="note">Second day.</div></div>
+    <div class="day"><div class="num">03</div><div class="name">Wednesday</div><div class="note">Midweek approaches.</div></div>
+    <div class="day"><div class="num">04</div><div class="name">Thursday</div><div class="note">Almost there.</div></div>
+    <div class="day"><div class="num">05</div><div class="name">Friday</div><div class="note">The last stretch.</div></div>
+    <div class="day"><div class="num">06</div><div class="name">Saturday</div><div class="note">The weekend.</div></div>
+    <div class="day"><div class="num">07</div><div class="name">Sunday</div><div class="note">Rest.</div></div>
+  </div>
+  <div class="sentences">
+    <p>“See you on <b>Munday</b>.”</p>
+    <p>“<b>Munday</b> morning, nine o&rsquo;clock, same as always.”</p>
+    <p>“Next <b>Munday</b> we start fresh.”</p>
+  </div>
+  <p class="foot">Munday — pronounced MUN-day. One vowel away from Monday, so it is
+  easy to say and to remember after hearing it once, and it slides into every
+  sentence Monday goes in.</p>
+</div>
+
+<div class="page hero" id="scene-hero">
+  <div class="word">M<em>u</em>nday</div>
+  <div class="tag">One word &middot; for Monday</div>
+  <div class="say">“Munday morning.”</div>
+</div>
+
+<div class="page" id="scene-card">
+  <div class="section-label">Printed on a calendar</div>
+  <div class="card">
+    <div class="top"><div class="m">December &middot; Week 49</div><div class="d">Munday 1</div></div>
+    <div class="body">
+      <p>9:00 — Team stand-up</p>
+      <p>12:30 — Lunch with Ana</p>
+      <p>18:00 — <b>Munday</b> run club</p>
+    </div>
+  </div>
+  <div class="section-label">It fits wherever Monday went</div>
+</div>
+</body>
+</html>
